@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 190" width="840" height="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" shape-rendering="crispEdges">
+<title>Where a trade's fee goes: trader, Uniswap v4 pool, fee hook, founder</title>
+<defs>
+<pattern id="checker" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#16181c"/><rect x="6" y="6" width="6" height="6" fill="#16181c"/></pattern>
+<pattern id="slatechecker" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#638596"/><rect x="6" y="6" width="6" height="6" fill="#638596"/></pattern>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#f2a5a0"/></pattern>
+</defs>
+<rect width="840" height="190" fill="#fff"/>
+<rect x="100" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="112" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="124" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="136" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="148" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="160" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="172" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="184" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="196" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="208" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="220" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="232" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="244" y="75" width="6" height="6" fill="#c6c8cc"/>
+<path d="M246,69 l9,9 l-9,9 z" fill="#16181c"/>
+<text x="173" y="62" fill="#6b7079" text-anchor="middle" font-size="13" font-weight="400" shape-rendering="auto">buys or sells</text>
+<rect x="330" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="342" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="354" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="366" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="378" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="390" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="402" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="414" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="426" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="438" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="450" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="462" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="474" y="75" width="6" height="6" fill="#c6c8cc"/>
+<path d="M476,69 l9,9 l-9,9 z" fill="#16181c"/>
+<text x="403" y="62" fill="#6b7079" text-anchor="middle" font-size="13" font-weight="400" shape-rendering="auto">1% taken, in HYPE</text>
+<rect x="560" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="572" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="584" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="596" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="608" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="620" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="632" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="644" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="656" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="668" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="680" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="692" y="75" width="6" height="6" fill="#c6c8cc"/>
+<rect x="704" y="75" width="6" height="6" fill="#c6c8cc"/>
+<path d="M706,69 l9,9 l-9,9 z" fill="#16181c"/>
+<text x="633" y="62" fill="#6b7079" text-anchor="middle" font-size="13" font-weight="400" shape-rendering="auto">flush()</text>
+<path d="M36,48 h48 v6 h6 v48 h-6 v6 h-48 v-6 h-6 v-48 h6 z" fill="#16181c"/><path d="M42,54 h36 v6 h6 v36 h-6 v6 h-36 v-6 h-6 v-36 h6 z" fill="url(#dots)"/>
+<text x="60" y="132" fill="#16181c" text-anchor="middle" font-size="13" font-weight="600" shape-rendering="auto">trader</text>
+<text x="60" y="150" fill="#6b7079" text-anchor="middle" font-size="13" font-weight="400" shape-rendering="auto">any wallet</text>
+<path d="M266,48 h48 v6 h6 v48 h-6 v6 h-48 v-6 h-6 v-48 h6 z" fill="#16181c"/><path d="M272,54 h36 v6 h6 v36 h-6 v6 h-36 v-6 h-6 v-36 h6 z" fill="#638596"/>
+<text x="290" y="132" fill="#16181c" text-anchor="middle" font-size="13" font-weight="600" shape-rendering="auto">pool</text>
+<text x="290" y="150" fill="#6b7079" text-anchor="middle" font-size="13" font-weight="400" shape-rendering="auto">Uniswap v4</text>
+<path d="M496,48 h48 v6 h6 v48 h-6 v6 h-48 v-6 h-6 v-48 h6 z" fill="#16181c"/><path d="M502,54 h36 v6 h6 v36 h-6 v6 h-36 v-6 h-6 v-36 h6 z" fill="url(#checker)"/>
+<text x="520" y="132" fill="#16181c" text-anchor="middle" font-size="13" font-weight="600" shape-rendering="auto">fee hook</text>
+<text x="520" y="150" fill="#6b7079" text-anchor="middle" font-size="13" font-weight="400" shape-rendering="auto">holds the HYPE</text>
+<path d="M726,48 h48 v6 h6 v48 h-6 v6 h-48 v-6 h-6 v-48 h6 z" fill="#16181c"/><path d="M732,54 h36 v6 h6 v36 h-6 v6 h-36 v-6 h-6 v-36 h6 z" fill="#f2a5a0"/>
+<text x="750" y="132" fill="#16181c" text-anchor="middle" font-size="13" font-weight="600" shape-rendering="auto">founder</text>
+<text x="750" y="150" fill="#6b7079" text-anchor="middle" font-size="13" font-weight="400" shape-rendering="auto">a Ledger wallet</text>
+<text x="420" y="180" fill="#6b7079" text-anchor="middle" font-size="13" font-weight="400" shape-rendering="auto">anyone can call flush(); it can only pay the founder</text>
+</svg>

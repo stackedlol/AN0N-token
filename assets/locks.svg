@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 294" width="840" height="294" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" shape-rendering="crispEdges">
+<title>Locks: pool liquidity and later seasons locked until Dec 18, 2027; founder locked until then, then released over a year</title>
+<defs>
+<pattern id="checker" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#16181c"/><rect x="6" y="6" width="6" height="6" fill="#16181c"/></pattern>
+<pattern id="slatechecker" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#638596"/><rect x="6" y="6" width="6" height="6" fill="#638596"/></pattern>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#f2a5a0"/></pattern>
+</defs>
+<rect width="840" height="294" fill="#fff"/>
+<text x="152" y="59" fill="#16181c" text-anchor="end" font-size="13" font-weight="600" shape-rendering="auto">pool liquidity</text>
+<path d="M174,36 h246 v6 h6 v24 h-6 v6 h-246 v-6 h-6 v-24 h6 z" fill="#16181c"/><path d="M180,42 h234 v6 h6 v12 h-6 v6 h-234 v-6 h-6 v-12 h6 z" fill="url(#checker)"/>
+<text x="438" y="59" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">lock ends</text>
+<text x="152" y="115" fill="#16181c" text-anchor="end" font-size="13" font-weight="600" shape-rendering="auto">later seasons</text>
+<path d="M174,92 h246 v6 h6 v24 h-6 v6 h-246 v-6 h-6 v-24 h6 z" fill="#16181c"/><path d="M180,98 h234 v6 h6 v12 h-6 v6 h-234 v-6 h-6 v-12 h6 z" fill="url(#checker)"/>
+<text x="438" y="115" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">released at once</text>
+<text x="152" y="171" fill="#16181c" text-anchor="end" font-size="13" font-weight="600" shape-rendering="auto">founder</text>
+<path d="M174,148 h246 v6 h6 v24 h-6 v6 h-246 v-6 h-6 v-24 h6 z" fill="#16181c"/><path d="M180,154 h234 v6 h6 v12 h-6 v6 h-234 v-6 h-6 v-12 h6 z" fill="url(#checker)"/>
+<path d="M438,148 h246 v6 h6 v24 h-6 v6 h-246 v-6 h-6 v-24 h6 z" fill="#16181c"/><path d="M444,154 h234 v6 h6 v12 h-6 v6 h-234 v-6 h-6 v-12 h6 z" fill="url(#dots)"/>
+<text x="702" y="171" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">fully out</text>
+<rect x="168" y="204" width="528" height="2" fill="#16181c"/>
+<rect x="168" y="204" width="2" height="8" fill="#16181c"/>
+<text x="168" y="230" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">Dec 2026 · launch</text>
+<rect x="432" y="204" width="2" height="8" fill="#16181c"/>
+<text x="432" y="230" fill="#6b7079" text-anchor="middle" font-size="13" font-weight="400" shape-rendering="auto">Dec 18, 2027</text>
+<rect x="696" y="204" width="2" height="8" fill="#16181c"/>
+<text x="696" y="230" fill="#6b7079" text-anchor="end" font-size="13" font-weight="400" shape-rendering="auto">Dec 2028</text>
+<path d="M174,252 h24 v6 h6 v24 h-6 v6 h-24 v-6 h-6 v-24 h6 z" fill="#16181c"/><path d="M180,258 h12 v6 h6 v12 h-6 v6 h-12 v-6 h-6 v-12 h6 z" fill="url(#checker)"/>
+<text x="214" y="272" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">locked</text>
+<path d="M324,252 h24 v6 h6 v24 h-6 v6 h-24 v-6 h-6 v-24 h6 z" fill="#16181c"/><path d="M330,258 h12 v6 h6 v12 h-6 v6 h-12 v-6 h-6 v-12 h6 z" fill="url(#dots)"/>
+<text x="364" y="272" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">releasing</text>
+</svg>

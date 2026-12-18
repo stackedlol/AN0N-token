@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 180" width="840" height="180" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" shape-rendering="crispEdges">
+<title>Supply: 60% pool, 20% later seasons, 10% season 1, 10% founder</title>
+<defs>
+<pattern id="checker" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#16181c"/><rect x="6" y="6" width="6" height="6" fill="#16181c"/></pattern>
+<pattern id="slatechecker" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#638596"/><rect x="6" y="6" width="6" height="6" fill="#638596"/></pattern>
+<pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><rect width="6" height="6" fill="#f2a5a0"/></pattern>
+</defs>
+<rect width="840" height="180" fill="#fff"/>
+<path d="M42,36 h426 v6 h6 v48 h-6 v6 h-426 v-6 h-6 v-48 h6 z" fill="#16181c"/><path d="M48,42 h414 v6 h6 v36 h-6 v6 h-414 v-6 h-6 v-36 h6 z" fill="#638596"/>
+<text x="36" y="122" fill="#16181c" text-anchor="start" font-size="15" font-weight="600" shape-rendering="auto">60%</text>
+<text x="36" y="142" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">pool</text>
+<text x="36" y="160" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">600,000</text>
+<path d="M492,36 h132 v6 h6 v48 h-6 v6 h-132 v-6 h-6 v-48 h6 z" fill="#16181c"/><path d="M498,42 h120 v6 h6 v36 h-6 v6 h-120 v-6 h-6 v-36 h6 z" fill="url(#checker)"/>
+<text x="486" y="122" fill="#16181c" text-anchor="start" font-size="15" font-weight="600" shape-rendering="auto">20%</text>
+<text x="486" y="142" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">later seasons</text>
+<text x="486" y="160" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">200,000</text>
+<path d="M648,36 h60 v6 h6 v48 h-6 v6 h-60 v-6 h-6 v-48 h6 z" fill="#16181c"/><path d="M654,42 h48 v6 h6 v36 h-6 v6 h-48 v-6 h-6 v-36 h6 z" fill="url(#dots)"/>
+<text x="642" y="122" fill="#16181c" text-anchor="start" font-size="15" font-weight="600" shape-rendering="auto">10%</text>
+<text x="642" y="142" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">season 1</text>
+<text x="642" y="160" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">100,000</text>
+<path d="M732,36 h60 v6 h6 v48 h-6 v6 h-60 v-6 h-6 v-48 h6 z" fill="#16181c"/><path d="M738,42 h48 v6 h6 v36 h-6 v6 h-48 v-6 h-6 v-36 h6 z" fill="#f2a5a0"/>
+<text x="726" y="122" fill="#16181c" text-anchor="start" font-size="15" font-weight="600" shape-rendering="auto">10%</text>
+<text x="726" y="142" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">founder</text>
+<text x="726" y="160" fill="#6b7079" text-anchor="start" font-size="13" font-weight="400" shape-rendering="auto">100,000</text>
+<text x="804" y="22" fill="#6b7079" text-anchor="end" font-size="13" font-weight="400" shape-rendering="auto">1,000,000 AN0N · minted once, never again</text>
+</svg>
