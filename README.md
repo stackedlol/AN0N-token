@@ -6,8 +6,8 @@
 
 ```
 $AN0N  0xcB0ECa63695EaB8c9e71FCadA81f3f9988cc8fEe
-pool   Uniswap v4, HYPE/$AN0N · 1% fee a trade, paid in HYPE
-lock   0x9c07577ecD393862329c67C9d9Ce54f733eC8bc9 · the pool's liquidity is locked until Dec 18, 2027
+pool   Uniswap v4 · HYPE/$AN0N · 1% a trade, paid in HYPE
+lock   0x9c07577ecD393862329c67C9d9Ce54f733eC8bc9 · until Dec 18, 2027
 ```
 
 [DexScreener](https://dexscreener.com/elysium/0xcB0ECa63695EaB8c9e71FCadA81f3f9988cc8fEe) ·
@@ -25,21 +25,14 @@ can buy or sell. A trader's token follows how they trade; an agent's follows the
 
 <p align="center"><img src="assets/supply.svg" alt="Supply: 60% pool, 20% later seasons, 10% season 1, 10% founder" width="100%"></p>
 
-```
-1,000,000 AN0N   minted once, never again · no owner · no mint · no pause · no blocklist
-
-  600,000  60%  the pool, Uniswap v4 on Elysium   · bought from the pool · liquidity locked 12 months
-  200,000  20%  later seasons                     · locked 12 months, then released at once
-  100,000  10%  season 1 rewards                  · claims unlock over 90 days once the list is set
-  100,000  10%  founder                           · nothing for 12 months, then released over 12
-```
+1,000,000 AN0N, minted once. The token has no owner and can't mint more, pause trading or block a wallet.
 
 ## Locks
 
 <p align="center"><img src="assets/locks.svg" alt="Pool liquidity and later seasons locked until Dec 18, 2027; the founder's share locked until then, then released over a year" width="100%"></p>
 
 Nobody can take the pool's liquidity or move the locked AN0N early, the founder included. Each lock is a contract
-on chain, listed below.
+on chain, listed below. Season 1's rewards unlock over 90 days once the reward list is set.
 
 ## Fees
 
