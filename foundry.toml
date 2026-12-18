@@ -1,0 +1,30 @@
+[profile.default]
+src = "src"
+test = "test"
+script = "script"
+out = "out"
+libs = ["lib"]
+solc = "0.8.28"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 200
+remappings = [
+  "@openzeppelin/contracts/=lib/openzeppelin-contracts/contracts/",
+  "forge-std/=lib/forge-std/src/",
+  "@uniswap/v4-core/=lib/v4-periphery/lib/v4-core/",
+  "@uniswap/v4-periphery/=lib/v4-periphery/",
+  "permit2/=lib/v4-periphery/lib/permit2/",
+  "solmate/=lib/v4-periphery/lib/v4-core/lib/solmate/",
+]
+# Deploy scripts write the addresses they made to deployments/<network>.json.
+fs_permissions = [{ access = "read-write", path = "./deployments" }]
+
+[fuzz]
+runs = 1000
+
+[rpc_endpoints]
+# Elysium: Hyperliquid's layer 2 (Kinetiq). Mainnet is chain 99901, the testnet 99801; gas is HYPE on both.
+# The defaults are the public endpoints. For real use put an Alchemy URL (with its key) in ELYSIUM_RPC_URL in your
+# shell, never in this file.
+elysium = "${ELYSIUM_RPC_URL}"
+elysium_testnet = "${ELYSIUM_TESTNET_RPC_URL}"
